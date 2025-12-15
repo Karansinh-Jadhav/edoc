@@ -1,0 +1,87 @@
+/* --- SIGNUP FORM SPECIFIC OVERRIDES --- */
+
+/* 1. KEY FIX: Allow Scrolling on the Left Panel */
+.form-container.sign-up-form {
+    width: 50%; 
+    left: 0;
+    
+    /* Remove vertical padding from the form container for better scroll control */
+    padding-top: 0; 
+    padding-bottom: 0;
+    
+    /* FIX: Allow vertical scrolling */
+    overflow-y: auto; 
+    /* Maintain 100% height relative to the parent card */
+    height: 100%;
+}
+
+/* 2. FIX: Ensure content starts at the top and scrolls properly */
+.form-container .signup-form-grid {
+    display: flex;
+    flex-direction: column;
+    width: 100%; 
+    max-width: 380px; 
+    
+    /* FIX: Start content at the absolute top (crucial for showing buttons) */
+    justify-content: flex-start; 
+    align-items: center;
+    flex-shrink: 0; 
+    
+    /* Add padding to the top of the content area for visual spacing */
+    padding-top: 30px; 
+    
+    /* FIX: Add generous padding to the bottom so the last elements (buttons/link) scroll completely into view */
+    padding-bottom: 30px; 
+}
+
+/* 3. FIX: Input Group for First Name and Last Name to be SIDE-BY-SIDE */
+.form-container .input-group {
+    display: flex; /* Makes items inside flow horizontally */
+    gap: 10px; /* Space between inputs */
+    width: 100%;
+    margin-bottom: 5px; 
+}
+
+.container .input-group input { 
+    /* Overrides the default width: 100% from login.css to share space */
+    width: 50%; 
+    margin: 0; /* Remove vertical margin for tighter packing */
+}
+
+/* Button Group for Reset and Next */
+.form-container .button-group {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    margin-top: 20px; 
+    margin-bottom: 10px; 
+}
+
+.form-container .button-group .login-btn {
+    flex-grow: 1; 
+    width: auto; 
+    padding: 10px 20px;
+}
+
+/* Custom style for the Reset button (soft border) */
+.form-container .reset-btn {
+    background-color: transparent;
+    border: 1px solid #512da8;
+    color: #512da8;
+}
+
+.form-container .reset-btn:hover {
+    background-color: #f0f0f0;
+    border-color: #6a1b9a;
+    color: #6a1b9a;
+}
+
+/* Login link container */
+.form-container .login-link-container {
+    margin-top: 20px;
+}
+
+.form-container .login-link-container .sub-text {
+    display: inline;
+    margin: 0;
+}
